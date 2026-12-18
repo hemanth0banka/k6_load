@@ -1,5 +1,7 @@
 # k6 Load Tester
 
+![CI](https://github.com/hemanth0banka/k6_load/actions/workflows/ci.yml/badge.svg)
+
 A custom load testing platform inspired by k6, built using Go for the backend and React for the frontend.
 This project demonstrates how a real load testing tool works internally, including script management, concurrent execution, and result analysis.
 
